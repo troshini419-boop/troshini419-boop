@@ -1,164 +1,122 @@
-<!-- GitHub-compatible HTML + Markdown. No JavaScript or custom CSS required. -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111f,50:0e7490,100:10b981&height=240&section=header&text=THOTA%20ROSHINI&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CODE%20%C2%B7%20DATA%20%C2%B7%20DEFENSE&descAlignY=60&descSize=18" alt="Thota Roshini — Code, Data, Defense" width="100%" />
+<img src="./roshini-banner.gif" alt="Thota Roshini — animated circuit banner with a typed introduction" width="100%" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=700&height=55&lines=CSE+at+KMIT+%7C+Data+Science+at+IIT+Madras;Exploring+code%2C+data%2C+and+cybersecurity;Learning+today.+Building+what+comes+next." alt="Animated introduction: CSE at KMIT, Data Science at IIT Madras, exploring code and cybersecurity" width="700" />
+### Security-minded. Data-curious. Always learning.
 
-### 💻 CSE Student &nbsp; · &nbsp; 📊 Data Science Enthusiast &nbsp; · &nbsp; 🔐 Aspiring Cybersecurity Specialist
+**First-year CSE student · Data science explorer · Aspiring cybersecurity specialist**
 
-**Two academic paths. One curious mind. A future worth building.**
-
-[![KMIT](https://img.shields.io/badge/B.Tech_CSE-KMIT-0E7490?style=flat-square)](https://www.kmit.in/)
-[![IIT Madras](https://img.shields.io/badge/BS_Data_Science-IIT_Madras-047857?style=flat-square)](https://study.iitm.ac.in/ds/)
-![Focus](https://img.shields.io/badge/Exploring-Cybersecurity-0891B2?style=flat-square)
-![Profile Views](https://komarev.com/ghpvc/?username=troshini419-boop&label=PROFILE%20VIEWS&color=0e7490&style=flat-square)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/thota-roshini-4ab23b420)
-[![Email](https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:troshini419@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/roshini9471)
-[![Pinterest](https://img.shields.io/badge/Pinterest-Explore-BD081C?style=for-the-badge&logo=pinterest&logoColor=white)](https://pinterest.com/befabulous)
+[![LinkedIn](https://img.shields.io/badge/LET'S_CONNECT-0E7490?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/thota-roshini-4ab23b420)
+[![Email](https://img.shields.io/badge/SAY_HELLO-047857?style=for-the-badge&logo=gmail&logoColor=white)](mailto:troshini419@gmail.com)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-BE5265?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/roshini9471)
+[![Pinterest](https://img.shields.io/badge/PINTEREST-BD081C?style=for-the-badge&logo=pinterest&logoColor=white)](https://pinterest.com/befabulous)
 
 </div>
 
 ---
 
-## `01` / 👩‍💻 The Person Behind the Code
+## 🪄 Beyond the introduction
 
-Hi, I'm **Thota Roshini**—a first-year student exploring the intersection of **computer science, data science, and cybersecurity**.
+I'm **Thota Roshini**, a student drawn to the places where **code, data, and digital security** meet. I like questions that lead to more questions—and the moment when something complicated finally starts to make sense.
 
-I'm pursuing my **B.Tech in Computer Science and Engineering at Keshav Memorial Institute of Technology (KMIT)** in Narayanaguda, Hyderabad, while also studying in the **BS in Data Science and Applications program at IIT Madras**. These two paths give me an exciting opportunity to explore both how software is built and how data can help us understand the world.
+I'm pursuing **B.Tech in Computer Science and Engineering at Keshav Memorial Institute of Technology (KMIT), Narayanaguda, Hyderabad**, alongside the **BS in Data Science and Applications program at IIT Madras**. For me, these are two complementary ways to explore technology: understanding how systems are built and how information can become insight.
 
-My curiosity doesn't stop at making a program work. I want to understand **why it works, what its limitations are, and how it can be made more secure**. That's what draws me toward cybersecurity, ethical hacking, and the challenge of building software that people can trust.
+**Cybersecurity is the direction that especially excites me.** I want to understand not only how software works, but how it can fail, how it can be protected, and how to explore those questions ethically. I'm interested in ethical hacking and building secure software solutions, with respect for authorization and privacy.
 
-I'm sharpening my problem-solving skills in **C and Python**, participating in hackathons, and learning through the process of trying, debugging, and improving. I'm early in my journey, but I want every experiment to become a stronger foundation for the next one.
+Right now, I'm strengthening my **C and Python** skills, practicing problem-solving, and participating in hackathons. I'm learning to move from an idea to an experiment, from an error to an explanation, and from a first attempt to something better.
 
-I also enjoy the creative side of technology. From exploring ideas to presenting them clearly, I believe that careful thinking and imagination belong together.
+I also enjoy creative exploration with **Adobe tools**. Technology can be logical and imaginative at the same time—and I want to keep room for both.
 
-> **My ambition:** Build with curiosity. Learn with intention. Keep security in the conversation.
-
----
-
-## `02` / 🖥️ Profile Terminal
-
-```text
-roshini@learning-lab:~$ whoami
-
-  NAME       Thota Roshini
-  EDUCATION  B.Tech CSE @ KMIT
-             BS Data Science & Applications @ IIT Madras
-  LANGUAGES  C · Python
-  INTERESTS  Cybersecurity · Ethical Hacking · Data Science
-  PRACTICE   Problem Solving · Hackathons · Student Projects
-  MINDSET    Curious · Learning · Open to Collaboration
-
-roshini@learning-lab:~$ echo "Progress > perfection"
-Progress > perfection
-```
+> **Not here to pretend I know everything. Here to keep discovering what I can learn next.**
 
 ---
 
-## `03` / ⚡ My Working Toolkit
+## 🧬 Three directions. One learning journey.
+
+| 💻 BUILD | 📊 UNDERSTAND | 🔐 PROTECT |
+| :--- | :--- | :--- |
+| Computer science & programming | Data science & analytical thinking | Cybersecurity & ethical exploration |
+| Strengthening logic with C and Python | Learning how data becomes meaningful insight | Exploring how software can become more trustworthy |
+| **Clearer code. Stronger foundations.** | **Better questions. Deeper understanding.** | **Responsible curiosity. Security awareness.** |
+
+---
+
+## ⚡ The toolkit
 
 <div align="center">
 
-#### Programming
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-
-#### Tools & Creative Exploration
-
-![VS Code](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Adobe](https://img.shields.io/badge/Adobe-FF0000?style=for-the-badge)
 
-**A growing toolkit—not a finished skill set.**
+*Learning the tools. Understanding the ideas. Practicing the craft.*
 
 </div>
 
 ---
 
-## `04` / 🧭 The Learning Roadmap
+## 🌱 Inside my learning lab
 
-| Track | Where I want to go |
-| :--- | :--- |
-| 💻 **Computer Science** | Strengthen programming fundamentals, logic, and problem-solving habits. |
-| 📊 **Data Science** | Understand how data is explored, interpreted, and used to answer meaningful questions. |
-| 🔐 **Cybersecurity** | Explore security fundamentals and ethical hacking through authorized, responsible learning. |
-| 🚀 **Hackathons** | Practice turning ideas into working solutions while learning alongside a team. |
-| 🎨 **Creative Thinking** | Bring clarity, imagination, and thoughtful presentation to technical work. |
+- **Programming:** Build confidence in C and Python through consistent practice.
+- **Data science:** Connect academic learning with thoughtful exploration of data.
+- **Cybersecurity:** Study security concepts in ethical, authorized environments.
+- **Hackathons:** Learn through teamwork, experimentation, and real constraints.
+- **Student projects:** Collaborate on ideas that give everyone something worth learning.
 
 <details>
-<summary><b>🔎 Open my learning philosophy</b></summary>
+<summary><b>↳ Open the lab notes</b></summary>
 
-### Understand before memorizing.
-I want to know the reasoning behind a solution, not just reproduce its output.
+### My approach to getting better
 
-### Build small. Learn deeply.
-A small project can teach a lot when I take time to explore its decisions, mistakes, and improvements.
+```text
+ASK       a question worth exploring
+LEARN     the idea behind the answer
+BUILD     a small experiment
+DEBUG     assumptions, not just errors
+REFLECT   on what changed
+REPEAT    with a little more understanding
+```
 
-### Treat debugging as discovery.
-A bug is a chance to investigate an assumption and understand the system better.
+I want to understand a solution before memorizing it, make room for constructive feedback, and treat every project as an opportunity to improve.
 
-### Keep security ethical.
-Security exploration belongs in authorized environments, with respect for privacy and other people's systems.
-
-### Stay open to feedback.
-Good questions, constructive feedback, and collaboration can make the learning journey stronger.
+**Small steps count. Honest progress counts more.**
 
 </details>
 
 ---
 
-## `05` / 📈 The Contribution Dashboard
+## 📈 A journey, in contributions
 
 <div align="center">
 
-<img src="https://github-readme-stats.shion.dev/api?username=troshini419-boop&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=34D399&text_color=C9D1D9&include_all_commits=true&count_private=false" alt="Roshini's public GitHub statistics" width="480" />
+<img src="https://github-readme-stats.shion.dev/api?username=troshini419-boop&show_icons=true&hide_border=true&bg_color=0A1017&title_color=54E6DE&icon_color=88E2A9&text_color=F1F5F8&include_all_commits=true&count_private=false" alt="Roshini's public GitHub statistics" width="49%" />
+<img src="https://streak-stats.demolab.com/?user=troshini419-boop&hide_border=true&background=0A1017&ring=54E6DE&fire=FF8474&currStreakNum=F1F5F8&sideNums=F1F5F8&currStreakLabel=54E6DE&sideLabels=9BADB7&dates=9BADB7" alt="Roshini's GitHub contribution streak" width="49%" />
 
 <br /><br />
 
-<img src="https://streak-stats.demolab.com/?user=troshini419-boop&theme=github-dark-blue&hide_border=true" alt="Roshini's GitHub contribution streak" width="480" />
-
-<br /><br />
-
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=troshini419-boop&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9&count_private=false" alt="Languages used in Roshini's public repositories" width="400" />
-
-**Small contributions. Real practice. A journey in motion.**
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=troshini419-boop&layout=compact&hide_border=true&bg_color=0A1017&title_color=54E6DE&text_color=F1F5F8&count_private=false" alt="Languages used in Roshini's public repositories" width="380" />
 
 </div>
 
-<!-- Third-party graphics can occasionally be unavailable. Repository language percentages do not measure proficiency. -->
-
----
-
-## `06` / 🤝 Let's Build Something Worth Learning From
-
-I'm open to collaborating on **student projects, hackathon ideas, and beginner-friendly explorations of programming, data science, or cybersecurity**.
-
-If you enjoy asking questions, sharing resources, or working through challenges together, let's connect. We don't need to know everything before we begin—we just need the curiosity to learn and the willingness to contribute.
-
-<div align="center">
-
-[![Connect on LinkedIn](https://img.shields.io/badge/LET'S_CONNECT-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/thota-roshini-4ab23b420)
-[![Send an Email](https://img.shields.io/badge/HAVE_AN_IDEA%3F-Email_Me-047857?style=for-the-badge&logo=gmail&logoColor=white)](mailto:troshini419@gmail.com)
-
-### ✨ Learning the foundations. Exploring the possibilities.
-
-**Thanks for visiting my corner of GitHub.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111f,50:0e7490,100:10b981&height=110&section=footer" alt="Cyan and emerald wave footer" width="100%" />
-
-</div>
-
+<!-- Third-party statistics may occasionally be unavailable. Language percentages describe repositories, not proficiency. -->
 
 ---
 
 <div align="center">
-  
-### 💰 Support My Work
-<a href="https://paypal.me/@TRoshini"><img src="https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white" /></a>
+
+## 🤝 Good ideas grow better together.
+
+I'm open to **student projects, hackathon teams, learning resources, and conversations about code, data, or cybersecurity**.
+
+If you're curious too, let's connect.
+
+**[LinkedIn](https://linkedin.com/in/thota-roshini-4ab23b420) · [Email](mailto:troshini419@gmail.com) · [GitHub](https://github.com/troshini419-boop)**
+
+### Learn with intention. Build with curiosity.
+
+![Profile Views](https://komarev.com/ghpvc/?username=troshini419-boop&label=THANKS%20FOR%20VISITING&color=0e7490&style=flat-square)
 
 </div>
+
