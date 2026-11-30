@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111f,50:0e7490,100:10b981&height=240&section=header&text=THOTA%20ROSHINI&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CODE%20%C2%B7%20DATA%20%C2%B7%20DEFENSE&descAlignY=60&descSize=18" alt="Thota Roshini — Code, Data, Defense" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111f,50:0e7490,100:10b981&height=240&section=header&text=THOTA%20ROSHINI&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CODE%20%C2%B7%20DATA%20%C2%B7%20DEFENSE&descAlignY=60&descSize=18" alt="Thota Roshini — Code, Data, Explore" width="100%" />
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=700&height=55&lines=CSE+at+KMIT+%7C+Data+Science+at+IIT+Madras;Exploring+code%2C+data%2C+and+cybersecurity;Learning+today.+Building+what+comes+next." alt="Animated introduction: CSE at KMIT, Data Science at IIT Madras, exploring code and cybersecurity" width="700" />
 
@@ -37,6 +37,7 @@ I'm sharpening my problem-solving skills in **C and Python**, participating in h
 I also enjoy the creative side of technology. From exploring ideas to presenting them clearly, I believe that careful thinking and imagination belong together.
 
 > **My ambition:** Build with curiosity. Learn with intention. Keep security in the conversation.
+> **Not here to pretend I know everything. Here to keep discovering what I can learn next.**
 
 ---
 
